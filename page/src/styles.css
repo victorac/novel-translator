@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter/wght.css";
+@import "@fontsource-variable/source-serif-4/wght.css";
+@import "@fontsource-variable/noto-serif-jp/wght.css";
+
+/* Dark only. The names are shadcn's, the colours are the app's. */
+@theme {
+  --color-background: #16191c;
+  --color-card: #1e2327;
+  --color-secondary: #283036;
+  --color-foreground: #e8ebec;
+  --color-secondary-foreground: #e8ebec;
+  --color-muted-foreground: #a9b3b8;
+  --color-primary: #9fd0ec;
+  --color-primary-foreground: #10202a;
+  --color-border: #2c353a;
+  --color-input: #56636b;
+  --color-track: #333d43;
+  --color-ring: #9fd0ec;
+  --color-good: #8fd6b0;
+  --color-destructive: #f0a8a0;
+  --color-due: #ffc35c;
+  --font-sans: "Inter Variable", "Segoe UI", system-ui, sans-serif;
+  --font-serif: "Source Serif 4 Variable", Georgia, serif;
+  --font-ja: "Noto Serif JP Variable", "Yu Mincho", "Hiragino Mincho ProN", serif;
+}
+
+@layer base {
+  :root { color-scheme: dark; scrollbar-gutter: stable; }
+  :root:has(.panes) { scrollbar-gutter: auto; }
+  body { @apply bg-background font-sans text-[15px]/[1.5] text-foreground; }
+  button:not(:disabled), select { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-ring); outline-offset: 2px; }
+  rt { @apply font-sans text-[10px] text-muted-foreground; }
+}

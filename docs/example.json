@@ -1,0 +1,1310 @@
+{
+ "GET /api/books": [
+  {
+   "id": 1,
+   "title": "灰雪の器",
+   "chapters": [
+    {
+     "id": 1,
+     "position": 1,
+     "begun": false,
+     "done": false
+    },
+    {
+     "id": 2,
+     "position": 2,
+     "begun": false,
+     "done": false
+    },
+    {
+     "id": 3,
+     "position": 3,
+     "begun": true,
+     "done": true
+    }
+   ]
+  }
+ ],
+ "GET /api/book/1": {
+  "id": 1,
+  "title": "灰雪の器",
+  "notes": "",
+  "reader": "Gemma",
+  "chapters": [
+   {
+    "id": 1,
+    "position": 1,
+    "title": "第一章　窯の火",
+    "title_en": "",
+    "lines": 26,
+    "translated": 0,
+    "done": false
+   },
+   {
+    "id": 2,
+    "position": 2,
+    "title": "第二章　雪の朝",
+    "title_en": "",
+    "lines": 430,
+    "translated": 0,
+    "done": false
+   },
+   {
+    "id": 3,
+    "position": 3,
+    "title": "第三章　画商",
+    "title_en": "The Fire in the Kiln",
+    "lines": 22,
+    "translated": 22,
+    "done": true
+   },
+   {
+    "id": 4,
+    "position": 4,
+    "title": "",
+    "title_en": "",
+    "lines": 0,
+    "translated": 0,
+    "done": true
+   }
+  ],
+  "entries": [
+   {
+    "id": 8,
+    "ja": "柏木師匠",
+    "en": "Master Kashiwagi",
+    "kind": "character",
+    "gender": "male",
+    "note": "",
+    "status": "approved",
+    "from_chapter": 1,
+    "who": "薫's teacher.",
+    "guess": 0,
+    "choices": [],
+    "found_chapter": 2,
+    "main": "柏木師匠",
+    "type": "",
+    "fixed": 1,
+    "names": [
+     {
+      "ja": "柏木師匠",
+      "en": "Master Kashiwagi"
+     }
+    ],
+    "chapters": [],
+    "readings": [],
+    "news": false,
+    "about": "Kaoru's teacher."
+   },
+   {
+    "id": 1,
+    "ja": "青葉窯",
+    "en": "Aoba Kiln",
+    "kind": "place",
+    "gender": "unknown",
+    "note": "",
+    "status": "approved",
+    "from_chapter": 1,
+    "who": "",
+    "guess": 0,
+    "choices": [],
+    "found_chapter": 1,
+    "main": "青葉窯",
+    "type": "",
+    "fixed": 1,
+    "names": [
+     {
+      "ja": "青葉窯",
+      "en": "Aoba Kiln"
+     }
+    ],
+    "chapters": [
+     1,
+     2,
+     3
+    ],
+    "readings": [],
+    "news": false,
+    "about": ""
+   },
+   {
+    "id": 4,
+    "ja": "灰雪",
+    "en": "Haiyuki",
+    "kind": "term",
+    "gender": "unknown",
+    "note": "",
+    "status": "proposed",
+    "from_chapter": 1,
+    "who": "",
+    "guess": 1,
+    "choices": [],
+    "found_chapter": 1,
+    "main": "灰雪",
+    "type": "",
+    "fixed": 1,
+    "names": [
+     {
+      "ja": "灰雪",
+      "en": "Haiyuki"
+     }
+    ],
+    "chapters": [
+     1,
+     2,
+     3
+    ],
+    "readings": [],
+    "news": false,
+    "about": ""
+   },
+   {
+    "id": 6,
+    "ja": "柏木",
+    "en": "Kashiwagi",
+    "kind": "character",
+    "gender": "male",
+    "note": "",
+    "status": "proposed",
+    "from_chapter": 1,
+    "who": "A potter who runs the kiln and says little.",
+    "guess": 1,
+    "choices": [
+     [
+      "かしわぎ",
+      "Kashiwagi"
+     ],
+     [
+      "かしわき",
+      "Kashiwaki"
+     ]
+    ],
+    "found_chapter": 1,
+    "main": "柏木",
+    "type": "",
+    "fixed": 1,
+    "names": [
+     {
+      "ja": "柏木",
+      "en": "Kashiwagi"
+     }
+    ],
+    "chapters": [
+     1,
+     2,
+     3
+    ],
+    "readings": [],
+    "news": true,
+    "about": "A potter who runs the kiln and says little."
+   },
+   {
+    "id": 7,
+    "ja": "真琴",
+    "en": "Makoto",
+    "kind": "character",
+    "gender": "unknown",
+    "note": "",
+    "status": "proposed",
+    "from_chapter": 1,
+    "who": "Kaoru's younger sister.",
+    "guess": 0,
+    "choices": [],
+    "found_chapter": 1,
+    "main": "真琴",
+    "type": "",
+    "fixed": 1,
+    "names": [
+     {
+      "ja": "真琴",
+      "en": "Makoto"
+     }
+    ],
+    "chapters": [
+     1,
+     2,
+     3
+    ],
+    "readings": [],
+    "news": true,
+    "about": "Kaoru's younger sister."
+   },
+   {
+    "id": 9,
+    "ja": "早瀬",
+    "en": "Hayase",
+    "kind": "term",
+    "gender": "unknown",
+    "note": "Read はやせ in the book",
+    "status": "proposed",
+    "from_chapter": 1,
+    "who": "",
+    "guess": 0,
+    "choices": [],
+    "found_chapter": 3,
+    "main": "早瀬",
+    "type": "can't tell",
+    "fixed": 1,
+    "names": [
+     {
+      "ja": "早瀬",
+      "en": "Hayase"
+     }
+    ],
+    "chapters": [
+     1,
+     2,
+     3
+    ],
+    "readings": [
+     "はやせ"
+    ],
+    "news": false,
+    "about": ""
+   },
+   {
+    "id": 2,
+    "ja": "薫",
+    "en": "Kaoru",
+    "kind": "character",
+    "gender": "female",
+    "note": "",
+    "status": "approved",
+    "from_chapter": 1,
+    "who": "An apprentice at the kiln.",
+    "guess": 0,
+    "choices": [],
+    "found_chapter": 1,
+    "main": "薫",
+    "type": "",
+    "fixed": 1,
+    "names": [
+     {
+      "ja": "薫",
+      "en": "Kaoru"
+     }
+    ],
+    "chapters": [
+     1,
+     2,
+     3
+    ],
+    "readings": [],
+    "news": true,
+    "about": "An apprentice at the kiln."
+   },
+   {
+    "id": 3,
+    "ja": "榊",
+    "en": "Sakaki",
+    "kind": "character",
+    "gender": "unknown",
+    "note": "",
+    "status": "approved",
+    "from_chapter": 1,
+    "who": "",
+    "guess": 0,
+    "choices": [],
+    "found_chapter": 1,
+    "main": "榊",
+    "type": "",
+    "fixed": 1,
+    "names": [
+     {
+      "ja": "榊",
+      "en": "Sakaki"
+     }
+    ],
+    "chapters": [
+     1,
+     2,
+     3
+    ],
+    "readings": [],
+    "news": false,
+    "about": ""
+   },
+   {
+    "id": 5,
+    "ja": "雪",
+    "en": "Yuki",
+    "kind": "character",
+    "gender": "unknown",
+    "note": "",
+    "status": "rejected",
+    "from_chapter": 1,
+    "who": "",
+    "guess": 0,
+    "choices": [],
+    "found_chapter": 1,
+    "main": "雪",
+    "type": "",
+    "fixed": 1,
+    "names": [
+     {
+      "ja": "雪",
+      "en": "Yuki"
+     }
+    ],
+    "chapters": [
+     1,
+     2,
+     3
+    ],
+    "readings": [],
+    "news": false,
+    "about": ""
+   }
+  ],
+  "loose": [
+   {
+    "id": 1,
+    "book_id": 1,
+    "kind": "spelling",
+    "ja": "椀",
+    "value": "tea bowl",
+    "reason": "",
+    "chapter": 1,
+    "status": "open"
+   }
+  ]
+ },
+ "GET /api/chapter/3": {
+  "id": 3,
+  "book_id": 1,
+  "position": 3,
+  "title": "第三章　画商",
+  "title_en": "The Fire in the Kiln",
+  "undo": [],
+  "lines": [
+   {
+    "id": 469,
+    "chapter_id": 3,
+    "position": 1,
+    "ja": "「榊《さかき》さん、まだ早い」と真琴《まこと》が言った。",
+    "en": "Makoto and Sakaki watched the snow fall over the kiln, and his hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "Makoto and Sakaki watched the snow fall over the kiln, and his hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 470,
+    "chapter_id": 3,
+    "position": 2,
+    "ja": "青葉窯《あおばがま》の屋根に雪が積もっていた。",
+    "en": "Aoba Kiln watched the snow fall over the kiln, and his hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "Aoba Kiln watched the snow fall over the kiln, and his hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 471,
+    "chapter_id": 3,
+    "position": 3,
+    "ja": "青葉窯《あおばがま》の屋根に雪が積もっていた。",
+    "en": "Aoba Kiln watched the snow fall over the kiln, and his hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "Aoba Kiln watched the snow fall over the kiln, and his hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 472,
+    "chapter_id": 3,
+    "position": 4,
+    "ja": "柏木《かしわぎ》は薪を割る手を止めなかった。",
+    "en": "Kashiwagi watched the snow fall over the kiln, and his hands grew cold.",
+    "edited": 0,
+    "suggestion": "Without a word, I set down the wood.\nI set the wood down in silence.\nSaying nothing, I lowered the wood.",
+    "person": "",
+    "before": "Kashiwagi watched the snow fall over the kiln, and his hands grew cold.",
+    "reason": "柏木 splits the firewood himself. 薫 is the one who is silent here.",
+    "original": "",
+    "problem": "Too literal.",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 473,
+    "chapter_id": 3,
+    "position": 5,
+    "ja": "青葉窯《あおばがま》の屋根に雪が積もっていた。",
+    "en": "Aoba Kiln watched the snow fall over the kiln, and his hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "Aoba Kiln watched the snow fall over the kiln, and his hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 474,
+    "chapter_id": 3,
+    "position": 6,
+    "ja": "早瀬《はやせ》は窓の光に椀をかざし、灰雪《はいゆき》の色を確かめた。",
+    "en": "Haiyuki and Hayase watched the snow fall over the kiln, and his hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "Haiyuki watched the snow fall over the kiln, and his hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 475,
+    "chapter_id": 3,
+    "position": 7,
+    "ja": "柏木《かしわぎ》は薪を割る手を止めなかった。",
+    "en": "Kashiwagi watched the snow fall over the kiln, and his hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "Kashiwagi watched the snow fall over the kiln, and his hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 476,
+    "chapter_id": 3,
+    "position": 8,
+    "ja": "長い間、誰も口をきかなかった。",
+    "en": "The fire had burned low, and nobody spoke.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "The fire had burned low, and nobody spoke.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 477,
+    "chapter_id": 3,
+    "position": 9,
+    "ja": "◇",
+    "en": "",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": false
+   },
+   {
+    "id": 478,
+    "chapter_id": 3,
+    "position": 10,
+    "ja": "翌朝、火はもう消えていた。",
+    "en": "The fire had burned low, and nobody spoke.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "The fire had burned low, and nobody spoke.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 479,
+    "chapter_id": 3,
+    "position": 11,
+    "ja": "薫《かおる》は棚の奥から小さな椀を出した。",
+    "en": "Kaoru watched the snow fall over the kiln, and her hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "Kaoru watched the snow fall over the kiln, and his hands grew cold.",
+    "before": "Kaoru watched the snow fall over the kiln, and her hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 480,
+    "chapter_id": 3,
+    "position": 12,
+    "ja": "薫《かおる》は棚の奥から小さな椀を出した。",
+    "en": "Kaoru watched the snow fall over the kiln, and her hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "Kaoru watched the snow fall over the kiln, and his hands grew cold.",
+    "before": "Kaoru watched the snow fall over the kiln, and her hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 481,
+    "chapter_id": 3,
+    "position": 13,
+    "ja": "長い間、誰も口をきかなかった。",
+    "en": "The fire had burned low, and nobody spoke.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "The fire had burned low, and nobody spoke.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 482,
+    "chapter_id": 3,
+    "position": 14,
+    "ja": "柏木《かしわぎ》は薪を割る手を止めなかった。",
+    "en": "Kashiwagi watched the snow fall over the kiln, and his hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "Kashiwagi watched the snow fall over the kiln, and his hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 483,
+    "chapter_id": 3,
+    "position": 15,
+    "ja": "青葉窯《あおばがま》の屋根に雪が積もっていた。",
+    "en": "Aoba Kiln watched the snow fall over the kiln, and his hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "Aoba Kiln watched the snow fall over the kiln, and his hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 484,
+    "chapter_id": 3,
+    "position": 16,
+    "ja": "柏木《かしわぎ》は薪を割る手を止めなかった。",
+    "en": "Kashiwagi watched the snow fall over the kiln, and his hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "Kashiwagi watched the snow fall over the kiln, and his hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 485,
+    "chapter_id": 3,
+    "position": 17,
+    "ja": "青葉窯《あおばがま》の屋根に雪が積もっていた。",
+    "en": "Aoba Kiln watched the snow fall over the kiln, and his hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "Aoba Kiln watched the snow fall over the kiln, and his hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 486,
+    "chapter_id": 3,
+    "position": 18,
+    "ja": "柏木《かしわぎ》は薪を割る手を止めなかった。",
+    "en": "Kashiwagi watched the snow fall over the kiln, and his hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "Kashiwagi watched the snow fall over the kiln, and his hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 487,
+    "chapter_id": 3,
+    "position": 19,
+    "ja": "◇",
+    "en": "",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": false
+   },
+   {
+    "id": 488,
+    "chapter_id": 3,
+    "position": 20,
+    "ja": "翌朝、火はもう消えていた。",
+    "en": "The fire had burned low, and nobody spoke.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "The fire had burned low, and nobody spoke.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 489,
+    "chapter_id": 3,
+    "position": 21,
+    "ja": "早瀬《はやせ》は窓の光に椀をかざし、灰雪《はいゆき》の色を確かめた。",
+    "en": "Haiyuki and Hayase watched the snow fall over the kiln, and his hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "Haiyuki watched the snow fall over the kiln, and his hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 490,
+    "chapter_id": 3,
+    "position": 22,
+    "ja": "長い間、誰も口をきかなかった。",
+    "en": "The fire had burned low, and nobody spoke.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "The fire had burned low, and nobody spoke.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 491,
+    "chapter_id": 3,
+    "position": 23,
+    "ja": "薫《かおる》は棚の奥から小さな椀を出した。",
+    "en": "Kaoru watched the snow fall over the kiln, and her hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "Kaoru watched the snow fall over the kiln, and his hands grew cold.",
+    "before": "Kaoru watched the snow fall over the kiln, and her hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   },
+   {
+    "id": 492,
+    "chapter_id": 3,
+    "position": 24,
+    "ja": "柏木《かしわぎ》は薪を割る手を止めなかった。",
+    "en": "Kashiwagi watched the snow fall over the kiln, and his hands grew cold.",
+    "edited": 0,
+    "suggestion": "",
+    "person": "",
+    "before": "Kashiwagi watched the snow fall over the kiln, and his hands grew cold.",
+    "reason": "",
+    "original": "",
+    "problem": "",
+    "comment": "",
+    "learned": 0,
+    "japanese": true
+   }
+  ],
+  "scenes": [
+   {
+    "first": 1,
+    "last": 9,
+    "done": true,
+    "started": true,
+    "researched": false,
+    "stale": true,
+    "point": "Who does Sakaki mean by that matter?"
+   },
+   {
+    "first": 10,
+    "last": 19,
+    "done": true,
+    "started": true,
+    "researched": true,
+    "stale": false,
+    "point": ""
+   },
+   {
+    "first": 20,
+    "last": 24,
+    "done": true,
+    "started": true,
+    "researched": false,
+    "stale": false,
+    "point": "Who does Sakaki mean by that matter?"
+   }
+  ],
+  "named": true,
+  "begun": true,
+  "not_names": []
+ },
+ "GET /api/entry/6/profile": {
+  "who": "A potter who runs the kiln and says little.",
+  "facts": [
+   {
+    "id": 1,
+    "text": "Talks like an old craftsman",
+    "quote": "",
+    "from_chapter": 2,
+    "gemma": 0
+   }
+  ],
+  "knows": [],
+  "joined": [],
+  "relations": [
+   {
+    "id": 1,
+    "text": "Kaoru is the apprentice of Kashiwagi",
+    "quote": "薫は棚の奥から小さな椀を出した。",
+    "chapter": 1,
+    "checked": true,
+    "whose": "",
+    "to": 2
+   }
+  ],
+  "findings": [
+   {
+    "id": 4,
+    "text": "Kashiwagi splits the firewood himself.",
+    "quote": "柏木は薪を割る手を止めなかった。",
+    "chapter": 2,
+    "checked": true,
+    "whose": ""
+   }
+  ],
+  "questions": [],
+  "suggestions": [
+   {
+    "id": 2,
+    "kind": "link",
+    "to": 8,
+    "quote": "「柏木師匠」と薫が呼んだ。"
+   }
+  ],
+  "says": [
+   {
+    "id": 1,
+    "says": "Kashiwagi has a fever and wants no doctor.",
+    "chapter": 2
+   }
+  ]
+ },
+ "GET /api/chapter/3/names": {
+  "log": [
+   {
+    "part": [
+     1,
+     24
+    ]
+   },
+   {
+    "names": [
+     {
+      "ja": "早瀬"
+     }
+    ],
+    "passed": [],
+    "answers": [
+     {
+      "lines": [
+       1,
+       24
+      ],
+      "said": "柏木、真琴、早瀬"
+     }
+    ],
+    "suggested": [],
+    "model": "Gemma"
+   },
+   {
+    "said": "Only the model looks for names, because Sudachi isn't installed. Run install_tools.py once."
+   },
+   {
+    "decided": [
+     {
+      "ja": "早瀬",
+      "en": "Hayase",
+      "type": "can't tell",
+      "kind": "term",
+      "gender": "unknown",
+      "read": "はやせ",
+      "asked": [
+       {
+        "question": "Its card",
+        "answer": "nothing"
+       },
+       {
+        "question": "How is 早瀬 written?",
+        "answer": "Hayase はやせ"
+       }
+      ]
+     }
+    ],
+    "model": "Gemma"
+   },
+   {
+    "added": [
+     {
+      "ja": "柏木師匠",
+      "says": ""
+     },
+     {
+      "ja": "真琴",
+      "says": ""
+     },
+     {
+      "ja": "灰雪",
+      "says": ""
+     },
+     {
+      "ja": "榊",
+      "says": ""
+     },
+     {
+      "ja": "薫",
+      "says": ""
+     },
+     {
+      "ja": "青葉窯",
+      "says": ""
+     }
+    ],
+    "model": "Gemma"
+   }
+  ]
+ },
+ "GET /api/chapter/3/trail/1": {
+  "log": [],
+  "problem": "",
+  "people": {
+   "brief": "語り手: 物語の外の人\n人物: 柏木は男性で、窯の主。薫は女性で、その弟子\n出来事: 薫が棚の奥から椀を出し、柏木は薪を割る手を止めない",
+   "asked": [
+    [
+     1,
+     "his",
+     "柏木",
+     ""
+    ],
+    [
+     2,
+     "his",
+     "柏木",
+     ""
+    ],
+    [
+     3,
+     "his",
+     "柏木",
+     ""
+    ],
+    [
+     4,
+     "his",
+     "柏木",
+     ""
+    ],
+    [
+     5,
+     "his",
+     "柏木",
+     ""
+    ],
+    [
+     6,
+     "his",
+     "柏木",
+     ""
+    ]
+   ],
+   "changed": []
+  },
+  "sent": [
+   "Kashiwagi is a man (he/him).",
+   "Kashiwagi: Talks like an old craftsman.",
+   "Sakaki is a man (he/him)."
+  ],
+  "terms": [
+   [
+    "青葉窯",
+    "Aoba Kiln"
+   ],
+   [
+    "灰雪",
+    "Haiyuki"
+   ],
+   [
+    "柏木",
+    "Kashiwagi"
+   ],
+   [
+    "真琴",
+    "Makoto"
+   ],
+   [
+    "早瀬",
+    "Hayase"
+   ],
+   [
+    "榊",
+    "Sakaki"
+   ]
+  ],
+  "before": [
+   [
+    "第三章　画商",
+    "The Fire in the Kiln"
+   ]
+  ],
+  "looked": true,
+  "lines": []
+ },
+ "GET /api/chapter/3/trail/10": {
+  "log": [
+   {
+    "questions": [
+     "Who splits the firewood?"
+    ],
+    "model": "Gemma"
+   },
+   {
+    "round": 1,
+    "did": "searched for 柏木 椀",
+    "words": "柏木 椀",
+    "blocks": [
+     {
+      "chapter": 2,
+      "line": 338,
+      "ja": "柏木は薪を割る手を止めなかった。",
+      "low": 363,
+      "high": 392,
+      "used": true
+     },
+     {
+      "chapter": 2,
+      "line": 298,
+      "ja": "柏木は薪を割る手を止めなかった。",
+      "low": 321,
+      "high": 350,
+      "used": false
+     },
+     {
+      "chapter": 2,
+      "line": 88,
+      "ja": "柏木は薪を割る手を止めなかった。",
+      "low": 111,
+      "high": 140,
+      "used": false
+     },
+     {
+      "chapter": 1,
+      "line": 12,
+      "ja": "柏木は薪を割る手を止めなかった。",
+      "low": 10,
+      "high": 20,
+      "used": false
+     }
+    ]
+   },
+   {
+    "concluded": true
+   }
+  ],
+  "problem": "",
+  "people": {
+   "brief": "語り手: 物語の外の人\n人物: 柏木は男性で、窯の主。薫は女性で、その弟子\n出来事: 薫が棚の奥から椀を出し、柏木は薪を割る手を止めない",
+   "asked": [
+    [
+     11,
+     "his",
+     "薫",
+     "her"
+    ],
+    [
+     12,
+     "his",
+     "薫",
+     "her"
+    ],
+    [
+     14,
+     "his",
+     "柏木",
+     ""
+    ],
+    [
+     15,
+     "his",
+     "柏木",
+     ""
+    ],
+    [
+     16,
+     "his",
+     "柏木",
+     ""
+    ],
+    [
+     17,
+     "his",
+     "柏木",
+     ""
+    ]
+   ],
+   "changed": [
+    {
+     "line": 11,
+     "ja": "薫は棚の奥から小さな椀を出した。",
+     "was": "Kaoru watched the snow fall over the kiln, and his hands grew cold.",
+     "now": "Kaoru watched the snow fall over the kiln, and her hands grew cold."
+    },
+    {
+     "line": 12,
+     "ja": "薫は棚の奥から小さな椀を出した。",
+     "was": "Kaoru watched the snow fall over the kiln, and his hands grew cold.",
+     "now": "Kaoru watched the snow fall over the kiln, and her hands grew cold."
+    }
+   ]
+  },
+  "sent": [
+   "Kashiwagi is a man (he/him).",
+   "Kashiwagi: Talks like an old craftsman.",
+   "Kaoru is a woman (she/her).",
+   "Kashiwagi splits the firewood himself.",
+   "Kaoru is the apprentice of Kashiwagi."
+  ],
+  "terms": [
+   [
+    "青葉窯",
+    "Aoba Kiln"
+   ],
+   [
+    "柏木",
+    "Kashiwagi"
+   ],
+   [
+    "薫",
+    "Kaoru"
+   ]
+  ],
+  "before": [
+   [
+    "第三章　画商",
+    "The Fire in the Kiln"
+   ],
+   [
+    "「榊さん、まだ早い」と真琴が言った。",
+    "Makoto and Sakaki watched the snow fall over the kiln, and his hands grew cold."
+   ],
+   [
+    "青葉窯の屋根に雪が積もっていた。",
+    "Aoba Kiln watched the snow fall over the kiln, and his hands grew cold."
+   ],
+   [
+    "青葉窯の屋根に雪が積もっていた。",
+    "Aoba Kiln watched the snow fall over the kiln, and his hands grew cold."
+   ],
+   [
+    "柏木は薪を割る手を止めなかった。",
+    "Kashiwagi watched the snow fall over the kiln, and his hands grew cold."
+   ],
+   [
+    "青葉窯の屋根に雪が積もっていた。",
+    "Aoba Kiln watched the snow fall over the kiln, and his hands grew cold."
+   ],
+   [
+    "早瀬は窓の光に椀をかざし、灰雪の色を確かめた。",
+    "Haiyuki and Hayase watched the snow fall over the kiln, and his hands grew cold."
+   ],
+   [
+    "柏木は薪を割る手を止めなかった。",
+    "Kashiwagi watched the snow fall over the kiln, and his hands grew cold."
+   ],
+   [
+    "長い間、誰も口をきかなかった。",
+    "The fire had burned low, and nobody spoke."
+   ]
+  ],
+  "looked": true,
+  "lines": [
+   {
+    "text": "柏木 splits the firewood himself.",
+    "about": "柏木",
+    "quote": "柏木は薪を割る手を止めなかった。",
+    "status": "told",
+    "why": "",
+    "basis": "quote",
+    "place": {
+     "chapter": 2,
+     "line": 338
+    }
+   }
+  ]
+ },
+ "GET /api/job, nothing running": {
+  "busy": false,
+  "current": null,
+  "waiting": [],
+  "message": "Checking he and she. Loading Gemma",
+  "done": 0,
+  "total": 1,
+  "error": "",
+  "version": 48,
+  "scene": {
+   "chapter": 3,
+   "first": 10,
+   "phase": "people"
+  },
+  "live": null,
+  "trail": [],
+  "left": null,
+  "elapsed": 0,
+  "result": {
+   "scene": 10,
+   "found": 1
+  }
+ },
+ "GET /api/job, loading a model": {
+  "busy": true,
+  "current": {
+   "kind": "translate",
+   "chapter": 3
+  },
+  "waiting": [],
+  "message": "Loading PLaMo",
+  "done": 0,
+  "total": 0,
+  "error": "",
+  "version": 51,
+  "scene": {
+   "chapter": 3,
+   "first": 1,
+   "phase": "translate"
+  },
+  "live": {
+   "model": "PLaMo",
+   "thinking": "",
+   "tokens": 0,
+   "seconds": 0,
+   "loading": true
+  },
+  "trail": [],
+  "left": null,
+  "elapsed": 0.033329010009765625,
+  "result": {
+   "scene": 10,
+   "found": 1
+  }
+ },
+ "GET /api/job, translating": {
+  "busy": true,
+  "current": {
+   "kind": "translate",
+   "chapter": 3
+  },
+  "waiting": [],
+  "message": "Loading PLaMo",
+  "done": 0,
+  "total": 0,
+  "error": "",
+  "version": 51,
+  "scene": {
+   "chapter": 3,
+   "first": 1,
+   "phase": "translate"
+  },
+  "live": {
+   "model": "PLaMo",
+   "thinking": "",
+   "tokens": 0,
+   "seconds": 0
+  },
+  "trail": [],
+  "left": null,
+  "elapsed": 1.5459709167480469,
+  "result": {
+   "scene": 10,
+   "found": 1
+  }
+ }
+}
